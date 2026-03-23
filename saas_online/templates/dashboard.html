@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>ROOT PANEL</h1>
+
+<a href="/gerar"><button>GERAR CHAVE</button></a>
+
+<table>
+<tr><th>HASH</th><th>STATUS</th><th>AÇÃO</th></tr>
+{% for k in keys %}
+<tr>
+<td>{{k[0][:10]}}...</td>
+<td>{{k[1]}}</td>
+<td><a href="/banir/{{k[0]}}">Banir</a></td>
+</tr>
+{% endfor %}
+</table>
+
+<h2>LOGS</h2>
+<ul>
+{% for l in logs %}
+<li>{{l[0]}} - {{l[1]}}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+
+body {
+    background: black;
+    color: lime;
+    font-family: Consolas;
+    text-align: center;
+}
+
+h1, h2 {
+    text-shadow: 0 0 15px lime;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid lime;
+    padding: 10px;
+}
+
+button {
+    background: black;
+    color: lime;
+    border: 1px solid lime;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.login-box {
+    margin-top: 100px;
+}
